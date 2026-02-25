@@ -1,0 +1,7 @@
+Cloud-Based Automation & Data Processing using Python
+•Developed Python scripts for data extraction, transformation, and loading (ETL) processes
+•	Automated cloud infrastructure monitoring and reporting using Python SDKs (Azure/AWS APIs)
+•	Built reusable modules for log parsing, data validation, and report generation
+•	Integrated REST APIs to fetch and push data between applications
+•	Implemented error handling, logging, and scheduling using cron/Azure Functions
+•	Used Git for version control and CI/CD integration
